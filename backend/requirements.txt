@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+SpeechRecognition
+edge-tts
+pyaudio
+requests
+python-dotenv
+google-generativeai
+# For system control
+pyautogui
+psutil
+pygame
+pycaw
+comtypes
+AppOpener
+duckduckgo-search
